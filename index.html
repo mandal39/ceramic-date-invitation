@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Керамик урлалын болзоо</title>
+<meta name="claude:search" content="Керамик урлалын болзоонд урих нэг хуудас урилга. Эргэлдэх ваартай зураг, огноо, цаг, газар, авчрах зүйлс, мөн Тийм/Үгүй хариу товчтой. Шавар, паалангын өнгөтэй, романтик картын маягтай.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#1f4e5a,#10272d);--card:light-dark(#fbf3ea,#1d1714);--ink:light-dark(#2b1d16,#f3e6d8);--clay:#d27a4f;--glaze:light-dark(#1f4e5a,#7fb8c4);--soft:light-dark(#6b5144,#c9b3a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;display:grid;place-items:center;padding:24px 16px;overflow-x:clip}
+h1,h2{font-family:Comfortaa,Nunito,sans-serif;line-height:1.1;margin:0}
+button{font:700 17px Nunito,sans-serif;min-height:48px;padding:0 26px;border-radius:999px;border:0;cursor:pointer}
+button:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.card{width:min(100%,560px);background:var(--card);border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgb(0 0 0/.35)}
+.art{background:var(--clay);display:grid;place-items:center;padding:28px 0 0;position:relative}
+.art svg{width:min(78%,320px);height:auto;display:block}
+.pot{transform-origin:160px 150px;animation:wob 3.2s ease-in-out infinite}
+.wheel{transform-origin:160px 236px;animation:spin 1.4s linear infinite}
+@keyframes wob{50%{transform:scaleX(.94) translateY(-3px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.body{padding:28px 28px 32px;text-align:center}
+.to{color:var(--clay);font-weight:700;margin:0 0 6px}
+h1{font-size:clamp(30px,7vw,44px)}
+.lead{color:var(--soft);margin:12px auto 22px;max-width:38ch}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 24px;text-align:start}
+.info div{border-top:2px solid var(--clay);padding-top:8px}
+.info b{display:block;font-size:13px;color:var(--soft);font-weight:700}
+.info span{font-weight:700}
+.bring{font-size:15px;color:var(--soft);margin:0 0 24px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;min-height:56px}
+#yes{background:var(--glaze);color:#fff}
+:root[data-theme=dark] #yes{color:#10272d}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #yes{color:#10272d}}
+#no{background:transparent;color:var(--soft);border:2px solid currentColor;transition:transform .25s}
+.done{display:none;padding:8px 0 0}
+.done h2{font-size:28px;color:var(--glaze)}
+.done p{margin:10px 0 0;color:var(--soft)}
+.card.ok .btns{display:none}.card.ok .done{display:block}
+.note{font-size:13px;color:var(--soft);opacity:.8;margin:22px 0 0}
+@media(max-width:480px){.info{grid-template-columns:1fr}.body{padding:24px 20px 28px}}
+</style>
+<main class="card" id="card">
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 320 260">
+      <ellipse class="wheel" cx="160" cy="236" rx="120" ry="18" fill="#8d4a2c"/>
+      <ellipse cx="160" cy="232" rx="104" ry="13" fill="#b9643d"/>
+      <g class="pot">
+        <path d="M118 228c-26-18-30-60-10-86 10-14 14-28 12-44h80c-2 16 2 30 12 44 20 26 16 68-10 86z" fill="#f0c9a6"/>
+        <path d="M120 98h80" stroke="#e0ad86" stroke-width="10" stroke-linecap="round"/>
+        <path d="M108 168c34 10 70 10 104 0" stroke="#1f4e5a" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M112 186c32 8 64 8 96 0" stroke="#1f4e5a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>
+        <path d="M160 140c-6-8-20-4-16 6 2 6 16 14 16 14s14-8 16-14c4-10-10-14-16-6z" fill="#d27a4f"/>
+      </g>
+      <path d="M58 120c14-6 28-4 36 8" stroke="#f0c9a6" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M262 120c-14-6-28-4-36 8" stroke="#f0c9a6" stroke-width="12" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="body">
+    <p class="to">Хамгаас хайртай хайрдаа зориулсан урилга</p>
+    <h1>Надтай хамт шавар зуурах уу?</h1>
+    <p class="lead">Хоёулаа хуруугаа шавардаж, бие биенийхээ хацранд нялж ваар эргүүлж, өөр өөрсдийнхөө бүтээлд нэг нэгэндээ зориулж хээ зурцгаая. Муруй хийсэн ч хамаагүй — тоглох хэрэггүй залга !</p>
+    <div class="info">
+      <div><b>Хэзээ</b><span>12-р сарын 19, Бямба</span></div>
+      <div><b>Цаг</b><span>14:00</span></div>
+      <div><b>Хаана</b><span>Ceraine art space</span></div>
+    </div>
+    <p class="bring">Хуучин хувцас өмсөөд ир. Шавар, хормогч, бүлээн цай манайх.</p>
+    <div class="btns" id="btns">
+      <button id="yes" type="button">Тийм ээ!</button>
+      <button id="no" type="button">Үгүй</button>
+    </div>
+    <div class="done" role="status">
+      <h2>Яахав, тохирлоо!</h2>
+      <p>Ням гарагт уулзъя. Хамгийн гоё аяга хэнийх болохыг харъя даа.</p>
+    </div>
+  </div>
+</main>
+<script>
+{
+  const card=document.getElementById('card'),no=document.getElementById('no'),yes=document.getElementById('yes');
+  const lines=['Итгэлтэй байна уу?','Дахиад бод доо','Аяга чинь гуньна шүү','Үгүй гэж байхгүй'];
+  let n=0;
+  const run=()=>{
+    no.textContent=lines[n%lines.length];n++;
+    const x=(Math.random()*2-1)*110,y=(Math.random()*2-1)*40;
+    no.style.transform=`translate(${x}px,${y}px)`;
+    yes.style.transform=`scale(${Math.min(1+n*.12,1.6)})`;
+  };
+  no.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')run()});
+  no.addEventListener('click',run);
+  yes.addEventListener('click',()=>card.classList.add('ok'));
+}
+</script>
+</body>
+</html>
